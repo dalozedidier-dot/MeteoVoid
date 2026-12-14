@@ -40,7 +40,7 @@ viz = [
 
 radar = [
   "wradlib>=2.2,<3",
-  "pysteps>=1.10,<2",
+  "pysteps>=1.10,<3",
 ]
 
 
